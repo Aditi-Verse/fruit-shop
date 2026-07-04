@@ -1,0 +1,15 @@
+import { Injectable } from '@angular/core';
+
+@Injectable({
+  providedIn: 'root'
+})
+export class BucketService {
+
+  constructor() { }
+
+  oldfruit: String[] = [
+    'banana',
+    'apple',
+    'kiwi',
+  ];
+}

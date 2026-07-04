@@ -1,0 +1,20 @@
+.task-box{
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e8ffe8;
+    border-radius: 10px;
+}
+
+input{
+    padding: 8px;
+    margin-left: 10px;
+}
+
+button{
+    margin-left: 10px;
+    padding: 8px 15px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
